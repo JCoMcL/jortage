@@ -26,7 +26,7 @@ RESTRICT="strip"
 RDEPEND="
 	app-crypt/mit-krb5
 	dev-libs/glib:2
-	media-libs/gst-plugins-base
+	media-libs/gst-plugins-base[opengl]
 	x11-themes/hicolor-icon-theme
 	sys-apps/dbus
 	sys-libs/zlib-ng
@@ -116,4 +116,3 @@ pkg_postrm() {
 	xdg_icon_cache_update
 	xdg_mimeinfo_database_update
 }
-
