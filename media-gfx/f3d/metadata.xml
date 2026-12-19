@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<longdescription lang="en">
+		F3D is a fast and minimalist 3D viewer. It supports many file formats,
+		from digital content to scientific datasets, and provides a C++ library
+		(libf3d) with C, Python and Java bindings.
+	</longdescription>
+	<use>
+		<flag name="alembic">Build the Alembic (ABC) reader plugin.</flag>
+		<flag name="assimp">Build the Assimp plugin (FBX, DAE, DXF, OFF, X, 3MF, AMF).</flag>
+		<flag name="ffmpeg">Enable video encoding through FFmpeg.</flag>
+		<flag name="hdf">Build the VTKHDF / Exodus / NetCDF plugin.</flag>
+		<flag name="java">Build the Java (JNI) bindings.</flag>
+		<flag name="occt">Build the OpenCASCADE plugin (STEP and IGES).</flag>
+		<flag name="openexr">Enable OpenEXR image support.</flag>
+		<flag name="pdal">Build the PDAL point-cloud plugin.</flag>
+		<flag name="python">Build the Python bindings (pyf3d).</flag>
+		<flag name="vdb">Build the OpenVDB plugin.</flag>
+		<flag name="webp">Enable WebP image support.</flag>
+	</use>
+	<upstream>
+		<bugs-to>https://github.com/f3d-app/f3d/issues</bugs-to>
+		<changelog>https://github.com/f3d-app/f3d/blob/master/doc/CHANGELOG.md</changelog>
+		<doc>https://f3d.app/doc/</doc>
+		<remote-id type="github">f3d-app/f3d</remote-id>
+	</upstream>
+</pkgmetadata>
