@@ -25,10 +25,6 @@ RDEPEND="
 
 BDEPEND="${RDEPEND}"
 
-PATCHES=(
-	"${FILESDIR}"/2026.05-no-haiku.patch
-)
-
 # Replace version string for static ebuild
 src_prepare() {
 	default_src_prepare
